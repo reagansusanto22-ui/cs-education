@@ -18,3 +18,9 @@ learning Computer Science and Informatics.
 - PHP
 - JavaScript
 - SQL
+
+## Current Focus (08/11)
+
+- Learning Git and GitHub
+- Studying data structures
+- Improving algorithmic problem-solving
