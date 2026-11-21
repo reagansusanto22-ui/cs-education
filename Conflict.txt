@@ -1,5 +1,4 @@
-<<<<<<< HEAD
 Application Status : Under Maintenance
-=======
 Feature Status: Feature Completed
->>>>>>> feature/git-practice
+Current Phase : Initial
+
